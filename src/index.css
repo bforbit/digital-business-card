@@ -1,0 +1,98 @@
+body {
+  background-color: #23252C;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+}
+
+.card-box {
+  width: 317px;
+  background-color: #1A1B21;
+  margin: auto;
+  border-radius: 10px;
+  margin-top: 50px;
+  text-align: center;
+}
+
+/* INFO */
+.profileTxt {
+  text-align: center;
+}
+
+.profileImg {
+  width: 317px;
+  height: 317px;
+  padding-bottom: 20px;
+}
+
+.name {
+  font-weight: bold;
+  font-size: 25px;
+}
+
+.jobTitle {
+  color: #F3BF99;
+  font-size: 12px;
+}
+
+.website {
+  font-size: 10.25px;
+  padding-bottom: 10px;
+}
+
+.website a:hover {
+  color: #F3BF99;
+}
+
+.website a:link, a:visited, a:active {
+  color: #fff;
+  text-decoration: none;
+}
+
+.email {
+  padding: 10px 100px;
+  font-size: 14px;
+  display: inline-flex;
+  margin-bottom: 20px;
+}
+
+.emailTxt {
+  padding-left: 7px;
+}
+
+/* ABOUT, INTERESTS */
+
+.aboutInterestsTxt {
+  margin: 0 30px;
+  text-align: left;
+}
+
+.about-interests-titles {
+  font-size: 16px;
+  font-weight: bold;
+  color: #F5F5F5;
+}
+
+.about-p, .interests-p {
+  font-size: 10.25px;
+  color: #DCDCDC;
+  line-height: 150%;
+  margin-top: 5px;
+}
+
+.about-p {
+  padding-bottom: 10px;
+}
+
+.interests-p {
+  padding-bottom: 30px;
+}
+
+/* FOOTER */
+
+footer {
+  background-color: #161619;
+}
+
+footer img {
+  padding: 20px 10px;
+}
